@@ -1,4 +1,3 @@
-# daily-note
 Md
-# Daily Note
-diary
+# Daily notes\
+one day to catch the first 1000 $
